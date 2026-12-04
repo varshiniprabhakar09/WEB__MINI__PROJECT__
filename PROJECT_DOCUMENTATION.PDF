@@ -1,0 +1,1071 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (The Royal Table \055 Project Documentation)
+/Author (The Royal Table Project)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 13 0 R 16 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 6129
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.866667 .835294 .784314 RG
+.5 w
+n 56.69291 805.0394 m 538.5827 805.0394 l S
+BT /F2 8 Tf 9.6 TL ET
+.12549 .12549 .12549 rg
+BT 1 0 0 1 56.69291 813.5433 Tm (THE ROYAL TABLE) Tj T* ET
+BT /F1 8 Tf 9.6 TL ET
+.435294 .415686 .388235 rg
+BT 1 0 0 1 420.6147 28.34646 Tm (Project Documentation  \177  Page 2) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 760.0315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (1. Project Overview) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 750.3315 cm
+q
+.7 w
+1 J
+.866667 .835294 .784314 RG
+n 0 0 m 469.8898 0 l S
+Q
+Q
+q
+1 0 0 1 62.69291 697.3315 cm
+q
+BT 1 0 0 1 0 35.5 Tm 15 TL /F2 9.5 Tf .12549 .12549 .12549 rg (The Royal Table) Tj /F1 9.5 Tf ( is a restaurant website project created using HTML and CSS. The website presents a) Tj T* -0.037949 Tw (restaurant-style visual experience and organises food offerings into clear menu categories. Its purpose is to give) Tj T* 0 Tw (visitors a convenient way to view the restaurant's featured dishes through a structured webpage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.3315 cm
+q
+BT 1 0 0 1 0 20.5 Tm -0.02996 Tw 15 TL /F1 9.5 Tf .12549 .12549 .12549 rg (The project uses a separate HTML file for page structure and a CSS file for visual styling. Food photographs are) Tj T* 0 Tw (stored locally in an ) Tj /F2 9.5 Tf (images) Tj /F1 9.5 Tf ( folder and referenced from the webpage using relative file paths.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 636.3315 cm
+q
+.709804 .541176 .270588 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Project aim) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 600.3315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 20.5 Tm /F1 9.5 Tf 15 TL -0.045249 Tw (To build a clean and attractive restaurant webpage that demonstrates fundamental front-end development skills,) Tj T* 0 Tw (including page structure, styling, image placement and content organisation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 571.3315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (2. Objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 561.6315 cm
+q
+.7 w
+1 J
+.866667 .835294 .784314 RG
+n 0 0 m 469.8898 0 l S
+Q
+Q
+q
+1 0 0 1 62.69291 538.6315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5.5 Tm /F1 9.5 Tf 15 TL (\177 Create a restaurant-themed webpage with a clear visual identity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 516.6315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5.5 Tm /F1 9.5 Tf 15 TL (\177 Use semantic HTML elements to organise the page content.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 494.6315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5.5 Tm /F1 9.5 Tf 15 TL (\177 Apply CSS to control layout, colours, typography, spacing and presentation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 472.6315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5.5 Tm /F1 9.5 Tf 15 TL (\177 Display food items with corresponding local image files.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 450.6315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5.5 Tm /F1 9.5 Tf 15 TL (\177 Separate the website structure, styling and image assets into organised project files.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 428.6315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5.5 Tm /F1 9.5 Tf 15 TL (\177 Practise building and managing a small front-end web project.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 399.6315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (3. Technologies and Tools) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 389.9315 cm
+q
+.7 w
+1 J
+.866667 .835294 .784314 RG
+n 0 0 m 469.8898 0 l S
+Q
+Q
+q
+1 0 0 1 70.86614 226.9315 cm
+q
+.12549 .12549 .12549 rg
+n 0 155 453.5433 -25 re f*
+.968627 .94902 .913725 rg
+n 0 130 453.5433 -130 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 137 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Technology) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.7165 137 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Purpose in the project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 111 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 8.5 Tf 12 TL (HTML5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.7165 111 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.5 Tf 12 TL (Defines the webpage structure, headings, content sections and image elements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 85 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 8.5 Tf 12 TL (CSS3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.7165 85 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.5 Tf 12 TL -0.082566 Tw (Controls the appearance of the page, including colours, spacing, typography and layout.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 8 59 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 8.5 Tf 12 TL (Image assets) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.7165 59 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.5 Tf 12 TL (Provides food photographs displayed with the menu items.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 33 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 8.5 Tf 12 TL (Web browser) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.7165 33 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.5 Tf 12 TL (Used to open, test and review the website output.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 7 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 8.5 Tf 12 TL (Code editor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.7165 7 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.5 Tf 12 TL (Used to write and edit the HTML and CSS files.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .784314 RG
+.5 w
+n 0 155 m 453.5433 155 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 155 l S
+n 453.5433 0 m 453.5433 155 l S
+n 0 130 m 453.5433 130 l S
+n 0 104 m 453.5433 104 l S
+n 0 78 m 453.5433 78 l S
+n 0 52 m 453.5433 52 l S
+n 0 26 m 453.5433 26 l S
+n 107.7165 0 m 107.7165 155 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 212.7583 cm
+Q
+q
+1 0 0 1 62.69291 185.7583 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (4. Website Content and Menu) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 176.0583 cm
+q
+.7 w
+1 J
+.866667 .835294 .784314 RG
+n 0 0 m 469.8898 0 l S
+Q
+Q
+q
+1 0 0 1 62.69291 138.0583 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 20.5 Tm /F1 9.5 Tf 15 TL (The menu content is arranged into three main food categories. Each dish is represented by a food image) Tj T* (referenced from the project's local images folder.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 48.18898 re
+f*
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /ZapfDingbats
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-BoldOblique
+/Encoding /WinAnsiEncoding
+/Name /F5
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F6
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 15 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 6946
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.866667 .835294 .784314 RG
+.5 w
+n 56.69291 805.0394 m 538.5827 805.0394 l S
+BT /F2 8 Tf 9.6 TL ET
+.12549 .12549 .12549 rg
+BT 1 0 0 1 56.69291 813.5433 Tm (THE ROYAL TABLE) Tj T* ET
+BT /F1 8 Tf 9.6 TL ET
+.435294 .415686 .388235 rg
+BT 1 0 0 1 420.6147 28.34646 Tm (Project Documentation  \177  Page 3) Tj T* ET
+Q
+q
+1 0 0 1 70.86614 616.0315 cm
+q
+.12549 .12549 .12549 rg
+n 0 166 453.5433 -25 re f*
+.968627 .94902 .913725 rg
+n 0 141 453.5433 -141 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 7 148 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Category) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.03937 148 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Menu items) Tj T* ET
+Q
+Q
+q
+1 0 0 1 281.9606 148 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Image files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 122 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 8.5 Tf 12 TL (Starters) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.03937 122 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.5 Tf 12 TL (Chicken Kebab; French Fries; Spring Rolls) Tj T* ET
+Q
+Q
+q
+1 0 0 1 281.9606 101 cm
+q
+BT 1 0 0 1 0 25 Tm 11 TL /F1 8 Tf .435294 .415686 .388235 rg (chicken-kebab.jpg) Tj  T* (french-fries.jpg) Tj  T* (spring-rolls.jpg) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 75 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 8.5 Tf 12 TL (Main Course) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.03937 75 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.5 Tf 12 TL (Classic Burger; Italian Pasta; Italian Pizza) Tj T* ET
+Q
+Q
+q
+1 0 0 1 281.9606 54 cm
+q
+BT 1 0 0 1 0 25 Tm 11 TL /F1 8 Tf .435294 .415686 .388235 rg (classic-burger.jpg) Tj  T* (italian-pasta.jpg) Tj  T* (italian-pizza.jpg) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 28 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 8.5 Tf 12 TL (Desserts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.03937 16 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 15.5 Tm /F1 8.5 Tf 12 TL (Chocolate Cake; Ice Cream; Strawberry) Tj T* (Dessert) Tj T* ET
+Q
+Q
+q
+1 0 0 1 281.9606 7 cm
+q
+BT 1 0 0 1 0 25 Tm 11 TL /F1 8 Tf .435294 .415686 .388235 rg (chocolate-cake.jpg) Tj  T* (ice-cream.jpg) Tj  T* (strawberry-dessert.jpg) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .784314 RG
+.5 w
+n 0 166 m 453.5433 166 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 166 l S
+n 453.5433 0 m 453.5433 166 l S
+n 0 141 m 453.5433 141 l S
+n 0 94 m 453.5433 94 l S
+n 0 47 m 453.5433 47 l S
+n 85.03937 0 m 85.03937 166 l S
+n 274.9606 0 m 274.9606 166 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 604.6929 cm
+Q
+q
+1 0 0 1 62.69291 568.6929 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 20.5 Tm /F1 9.5 Tf 15 TL (The website also includes a restaurant-themed hero/background visual. The supplied code references an) Tj T* (external Unsplash image for this background, while the nine menu photographs are referenced locally.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 539.6929 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (5. Project Folder Structure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 529.9929 cm
+q
+.7 w
+1 J
+.866667 .835294 .784314 RG
+n 0 0 m 469.8898 0 l S
+Q
+Q
+q
+1 0 0 1 70.86614 267.9929 cm
+q
+.968627 .94902 .913725 rg
+n 0 254 453.5433 -254 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 12 10 cm
+q
+BT 1 0 0 1 0 225.5 Tm 13 TL /F3 8.5 Tf .12549 .12549 .12549 rg (WEBMINIPROJECT/) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( index.html) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( style.css) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( project_documentation.pdf) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( images/) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (n) Tj /F3 8.5 Tf 13 TL ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( chicken-kebab.jpg) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (n) Tj /F3 8.5 Tf 13 TL ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( french-fries.jpg) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (n) Tj /F3 8.5 Tf 13 TL ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( spring-rolls.jpg) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (n) Tj /F3 8.5 Tf 13 TL ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( classic-burger.jpg) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (n) Tj /F3 8.5 Tf 13 TL ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( italian-pasta.jpg) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (n) Tj /F3 8.5 Tf 13 TL ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( italian-pizza.jpg) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (n) Tj /F3 8.5 Tf 13 TL ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( chocolate-cake.jpg) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (n) Tj /F3 8.5 Tf 13 TL ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( ice-cream.jpg) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (n) Tj /F3 8.5 Tf 13 TL ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( strawberry-dessert.jpg) Tj  T* ( ) Tj ( ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( screenshots/) Tj  T* ( ) Tj ( ) Tj ( ) Tj ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( homepage.png) Tj  T* ( ) Tj ( ) Tj ( ) Tj ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( menu.png) Tj  T* ( ) Tj ( ) Tj ( ) Tj ( ) Tj (  ) Tj /F4 8.5 Tf 13 TL (nnn) Tj /F3 8.5 Tf 13 TL ( dessert-section.png) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .784314 RG
+.7 w
+n 0 254 m 453.5433 254 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 254 l S
+n 453.5433 0 m 453.5433 254 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 256.6543 cm
+Q
+q
+1 0 0 1 62.69291 220.6543 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 20.5 Tm /F1 9.5 Tf 15 TL (Keeping these files in the same structure helps the browser locate the stylesheet and food images. The image) Tj T* (paths in the HTML should match the actual file names and folder names.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 191.6543 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (6. Implementation Summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 181.9543 cm
+q
+.7 w
+1 J
+.866667 .835294 .784314 RG
+n 0 0 m 469.8898 0 l S
+Q
+Q
+q
+1 0 0 1 62.69291 157.9543 cm
+q
+.709804 .541176 .270588 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (HTML structure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 121.9543 cm
+q
+BT 1 0 0 1 0 20.5 Tm 15 TL /F1 9.5 Tf .12549 .12549 .12549 rg (The ) Tj /F2 9.5 Tf (index.html) Tj /F1 9.5 Tf ( file acts as the main webpage. It contains the document metadata, page title, stylesheet) Tj T* (reference and the content elements used to display the restaurant website.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 97.95433 cm
+q
+.709804 .541176 .270588 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (CSS styling) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 61.95433 cm
+q
+BT 1 0 0 1 0 20.5 Tm 15 TL /F1 9.5 Tf .12549 .12549 .12549 rg (The ) Tj /F2 9.5 Tf (style.css) Tj /F1 9.5 Tf ( file is intended to hold the visual rules for the website. CSS is used to create a consistent) Tj T* (appearance and to style the restaurant content and menu presentation.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 48.18898 re
+f*
+Q
+
+
+endstream
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 18 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 5557
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.866667 .835294 .784314 RG
+.5 w
+n 56.69291 805.0394 m 538.5827 805.0394 l S
+BT /F2 8 Tf 9.6 TL ET
+.12549 .12549 .12549 rg
+BT 1 0 0 1 56.69291 813.5433 Tm (THE ROYAL TABLE) Tj T* ET
+BT /F1 8 Tf 9.6 TL ET
+.435294 .415686 .388235 rg
+BT 1 0 0 1 420.6147 28.34646 Tm (Project Documentation  \177  Page 4) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 767.0315 cm
+q
+.709804 .541176 .270588 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Image handling) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 731.0315 cm
+q
+BT 1 0 0 1 0 20.5 Tm 15 TL /F1 9.5 Tf .12549 .12549 .12549 rg (The menu photographs are stored in the ) Tj /F2 9.5 Tf (images) Tj /F1 9.5 Tf ( directory. Relative paths such as ) Tj /F2 9.5 Tf (images/chicken-kebab.jpg) Tj /F1 9.5 Tf  T* (connect each HTML image element to its corresponding local file.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 707.0315 cm
+q
+.709804 .541176 .270588 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Testing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 656.0315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 35.5 Tm /F1 9.5 Tf 15 TL (The website should be opened in a browser after saving the HTML, CSS and image files. Check that the) Tj T* (stylesheet loads correctly, every menu image appears, and the page sections are readable at different screen) Tj T* (widths.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 627.0315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (7. Screenshots and Output) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 617.3315 cm
+q
+.7 w
+1 J
+.866667 .835294 .784314 RG
+n 0 0 m 469.8898 0 l S
+Q
+Q
+q
+1 0 0 1 62.69291 564.3315 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 35.5 Tm /F1 9.5 Tf 15 TL (Add actual screenshots of your completed website in this section before final submission. Recommended) Tj T* (screenshots are the homepage/hero area, the starters and main-course menu, and the dessert section. Capture) Tj T* (the website in a browser so the screenshots show the real running output.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 489.3 cm
+q
+.968627 .94902 .913725 rg
+n 0 68.0315 453.5433 -68.0315 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 6.015748 cm
+q
+BT 1 0 0 1 8 47 Tm 14 TL /F5 9 Tf .12549 .12549 .12549 rg (Screenshot 1 \226 Homepage) Tj /F6 9 Tf  T* .435294 .415686 .388235 rg (Insert a screenshot showing the top section and restaurant identity.) Tj .12549 .12549 .12549 rg  T*  T* ([Insert your actual website screenshot here]) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .784314 RG
+.7 w
+n 0 68.0315 m 453.5433 68.0315 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 68.0315 l S
+n 453.5433 0 m 453.5433 68.0315 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 477.9614 cm
+Q
+q
+1 0 0 1 70.86614 409.9299 cm
+q
+.968627 .94902 .913725 rg
+n 0 68.0315 453.5433 -68.0315 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 6.015748 cm
+q
+BT 1 0 0 1 8 47 Tm 14 TL /F5 9 Tf .12549 .12549 .12549 rg (Screenshot 2 \226 Menu) Tj /F6 9 Tf  T* .435294 .415686 .388235 rg (Insert a screenshot showing the starters and main-course dishes.) Tj .12549 .12549 .12549 rg  T*  T* ([Insert your actual website screenshot here]) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .784314 RG
+.7 w
+n 0 68.0315 m 453.5433 68.0315 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 68.0315 l S
+n 453.5433 0 m 453.5433 68.0315 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 398.5913 cm
+Q
+q
+1 0 0 1 70.86614 330.5598 cm
+q
+.968627 .94902 .913725 rg
+n 0 68.0315 453.5433 -68.0315 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 6.015748 cm
+q
+BT 1 0 0 1 8 47 Tm 14 TL /F5 9 Tf .12549 .12549 .12549 rg (Screenshot 3 \226 Desserts) Tj /F6 9 Tf  T* .435294 .415686 .388235 rg (Insert a screenshot showing the dessert items and their photographs.) Tj .12549 .12549 .12549 rg  T*  T* ([Insert your actual website screenshot here]) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .784314 RG
+.7 w
+n 0 68.0315 m 453.5433 68.0315 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 68.0315 l S
+n 453.5433 0 m 453.5433 68.0315 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 319.2213 cm
+Q
+q
+1 0 0 1 62.69291 292.2213 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (8. Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 282.5213 cm
+q
+.7 w
+1 J
+.866667 .835294 .784314 RG
+n 0 0 m 469.8898 0 l S
+Q
+Q
+q
+1 0 0 1 62.69291 214.5213 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 50.5 Tm /F1 9.5 Tf 15 TL (The Royal Table project demonstrates the use of HTML and CSS to create a restaurant-themed webpage. It) Tj T* (brings together structured page content, visual styling and food imagery organised into menu categories.) Tj T* (Through this project, the developer practises basic front-end development, linking external stylesheets,) Tj T* (managing image assets and testing a webpage in a browser.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 177.5213 cm
+q
+.12549 .12549 .12549 rg
+BT 1 0 0 1 0 20.5 Tm /F1 9.5 Tf 15 TL (The project can be extended in the future with additional interactive features, improved accessibility, a working) Tj T* (reservation form and further responsive refinements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 153.5134 cm
+Q
+q
+1 0 0 1 70.86614 123.5134 cm
+q
+.968627 .94902 .913725 rg
+n 0 30 453.5433 -30 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 5 cm
+q
+BT 1 0 0 1 0 5.5 Tm 77.38815 0 Td 15 TL /F2 9.5 Tf .12549 .12549 .12549 rg (Project:) Tj /F1 9.5 Tf ( The Royal Table) Tj ( ) Tj ( ) Tj (  |  ) Tj ( ) Tj ( ) Tj /F2 9.5 Tf (Core technologies:) Tj /F1 9.5 Tf ( HTML5 + CSS3) Tj T* -77.38815 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.709804 .541176 .270588 RG
+.8 w
+n 0 30 m 453.5433 30 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 30 l S
+n 453.5433 0 m 453.5433 30 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 48.18898 re
+f*
+Q
+
+
+endstream
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000140 00000 n 
+0000000213 00000 n 
+0000000262 00000 n 
+0000000548 00000 n 
+0000006729 00000 n 
+0000006836 00000 n 
+0000006943 00000 n 
+0000007055 00000 n 
+0000007160 00000 n 
+0000007244 00000 n 
+0000007364 00000 n 
+0000007480 00000 n 
+0000007769 00000 n 
+0000014768 00000 n 
+0000014876 00000 n 
+0000015165 00000 n 
+0000020775 00000 n 
+trailer
+<<
+/Size 19
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+20883
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [20 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 20 0 R] >> >> >>
+endobj
+19 0 obj
+<< /Length 24276 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‘jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^Æjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:02bf979b-4721-42d5-8d52-eba6ca5eed94   ûjumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    ﬂcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameegpt-6gversionegpt-6dwhenx2026-12-04T14:35:06.746215ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estartT:flength^‘dnamenjumbf manifestcalgfsha256dhashX ZÂ—≥˝ºf˘¶Òaîä•4ôW;^zÒ”Ô)∏ÿˆYM≥cpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:e7c24f43-d15f-4da7-bad1-5f5ea4d323datclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:02bf979b-4721-42d5-8d52-eba6ca5eed94/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX ù{ÜÚ*™}¸‹µ⁄¶Wç©;á•èbW˝&j_√`q˝¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX oƒÑµTn±Q<:«≠\x?ª€tI≈ ä©ë9\hdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYå0Çà	*ÜHÜ˜†Çy0Çu10	`ÜHe 0Åà*ÜHÜ˜	†yw0u
++Éø0010	`ÜHe  ´Õıîˇªk¢GÃWfÒµà¶±H&s°ÛY…È
+≈ß	 ∞äVOQìˇ20261204143511.338038Z0Ä	 ™™êfaE›‹†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" çÇßY˙KbAü•ÿ…Ÿp*/Z•fINlØÊ„
+N±0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄô)≥Q4hb^ á˙Ì≈È†±∂¨í¿?Ì∞⁄¬Ë51>áèôö1ó^{5$zoçÌ{ô–}5/ˇlâïtÛv{Ø•¨¡º0⁄√'yqÁ•É]…sB?2MR2ä≠«Äl˛±∆¥Ï™Ö“Ì|ß°o÷ñ©˘4{qu¢ìÎzÔîß8<¥ˆu≠=∏ï‘”Œ;14<˚ $Á	∑Õ¬W·õçZ©8íÁ.}Ëuü§Ô8È*ã¯õtÍ9‚Õvãõ⁄.Kë¨‹¢Øz]ÁØXàê1”Bïñﬁ{Ï¶≤ÏÚ—!®ˇNX:#äCÇ◊Sî]9àfÿ˙æWNÀk◊ÕÓ˛ƒWûMπ(3°üo&⁄s™∑ê3ïÀÖØ¢…Ωêœæ%EB©ëN‹RÑÈF>óÖuoŸg`Nz!ÈìœUÈæÎ“eXÔP¥1éÏ˛≤âΩÂ#+#¶Nù#>ÑåXb¸ıl+m~E¥y3M1íÅj$fí3sõ%^u-msÂerVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261203170707Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261203170707Z†20261210170706Z°"0 0	+020161205170707Z°#0!0	+0s∆öcÎtË”˘ûÇò5F0	*ÜHÜ˜ ÇÅ 9·
+¿¡πkÚx+Ê\"q›Ï∑I]Êg˚º«[%Gò¯Õ·∫ã0$o6Rîu°Q3‘€ÃBò‰—ˇz_VëÃ°Âö(&§˚øª√ı‘üUÊ|
+îì{/â«z‡∆◊N~%wh‹ﬂÉhh¸=ΩW€4u“Ü^'jˆJéF4nÙtPŸm®@|Çí!∑—"9€ıòÂ˛ø≈√4÷íZ˛gƒËﬂYí¢+èπt©a∫%ùD†Éì∂Q4‚„SzµÉ&8c€¨dHœΩå%j√Ö^!ª∫ºck“àgq˙Ω:Nnﬁ¶¿§Vî∆õÕTö¨M˝SnÁöÜ¯˝∆,<©‹âw
+Ô—ƒ)'{–dÛ˙!î•\a≤·ﬂ1˙¡3ÍÜúÂÒrië|<ïI—\∑a7∞ÀøΩWçòe:à¡±Ä‹À« +~/ÚÏﬂæEâz‹G+Éjêô6òÛı@6
+Jr(_á—©ﬁwk‰≥~~ÀÙR†ÏÖªµ¬¬F4)nt∏¥wÁV…Ÿ2zW˘≥í÷å£∏†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&t                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ˆY ]Ôü6
+Ø.îµ˛…Ë:tEÏÀ.b‚öÍÚ[±É|aµY˜X&ÖÉ¸\ke ªwã∑;Pz±NE—t‰˘s»˝üı¿›(=ÎUƒ	éA „&Ø”&É“\—<N◊´û"$Â9¯ﬂ	M~Ûtævsu4äêxçË%mX÷…CñÌ$¥]ªÈMËg€”7ﬁàêÖëë‰≈äﬁIÙ+YÁVà)Pwê∆[’¶ˆıó›LJö5"èâïÎQ˘Aê$RP^ı/1‰œ
+â8j÷`SGËÇHÇ\ñ…ÙÆVˇ/Ë1Ô¨f-±îFƒ)}àkI_ît∂‚˝
+endstream
+endobj
+20 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 19 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000021342 00001 n 
+19 2
+0000021477 00000 n 
+0000045856 00000 n 
+trailer
+<< /Size 21 /Root 3 1 R /Prev 20883 >>
+startxref
+46052
+%%EOF
